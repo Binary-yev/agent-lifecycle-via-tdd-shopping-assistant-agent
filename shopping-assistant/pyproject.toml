@@ -5,6 +5,7 @@ description = ""
 authors = [
     {name = "binary-yev", email = "yev@email.com"},
 ]
+license = {text = "MIT"}
 
 
 
