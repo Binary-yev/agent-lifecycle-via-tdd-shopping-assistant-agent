@@ -1,5 +1,7 @@
 # Retail Shopping Assistant Agent
 
+[![CI](https://github.com/Binary-yev/agent-lifecycle-via-tdd-shopping-assistant-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Binary-yev/agent-lifecycle-via-tdd-shopping-assistant-agent/actions/workflows/ci.yml)
+
 An intelligent, secure AI shopping assistant built with the Google Agent Development Kit (ADK 2.0) and Python. This project demonstrates a secure-by-default architecture integrating threat modeling, local gating hooks, strict parameter validation, and comprehensive security testing.
 
 ---

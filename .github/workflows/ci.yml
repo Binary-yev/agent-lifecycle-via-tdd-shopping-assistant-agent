@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [ master, main ]
+  pull_request:
+    branches: [ master, main ]
+
+jobs:
+  ci-pipeline:
+    name: Lint, Safety, and Test Pipeline
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          version: "latest"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          cd shopping-assistant
+          uv sync --dev --extra lint
+
+      - name: Run Ruff Lint Check
+        run: |
+          cd shopping-assistant
+          uv run ruff check .
+
+      - name: Run Ruff Format Check
+        run: |
+          cd shopping-assistant
+          uv run ruff format . --check
+
+      - name: Run Codespell Check
+        run: |
+          cd shopping-assistant
+          uv run codespell
+
+      - name: Run Ty Type Check
+        run: |
+          cd shopping-assistant
+          uv run ty check .
+
+      - name: Run Semgrep Security Scan
+        run: |
+          cd shopping-assistant
+          uv run semgrep scan --config .semgrep/rules.yaml --error
+
+      - name: Run Unit & Security Tests
+        run: |
+          cd shopping-assistant
+          uv run pytest tests/unit tests/test_agent.py
