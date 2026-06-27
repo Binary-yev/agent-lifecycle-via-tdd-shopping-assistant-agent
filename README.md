@@ -1,6 +1,11 @@
 # Retail Shopping Assistant Agent
 
 [![CI](https://github.com/Binary-yev/agent-lifecycle-via-tdd-shopping-assistant-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Binary-yev/agent-lifecycle-via-tdd-shopping-assistant-agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![Google ADK](https://img.shields.io/badge/Google_ADK-2.x-4285F4?logo=google&logoColor=white)](https://adk.dev/)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://pre-commit.com/)
 
 An intelligent, secure AI shopping assistant built with the Google Agent Development Kit (ADK 2.0) and Python. This project demonstrates a secure-by-default architecture integrating threat modeling, local gating hooks, strict parameter validation, and comprehensive security testing.
 
