@@ -66,6 +66,26 @@ Defined in [`shopping-assistant/.agents/CONTEXT.md`](file:///shopping-assistant/
 
 ---
 
+## 📂 Project Structure
+
+```
+agent-lifecycle-via-tdd-shopping-assistant-agent/
+├── README.md               # Root documentation
+├── LICENSE                 # License file
+├── .github/                # GitHub Actions workflow configuration
+└── shopping-assistant/     # Core project files
+    ├── app/                # Core agent and tools code
+    │   ├── agent.py        # Agent initialization and definition
+    │   └── tools.py        # Business logic tools (checkout, loyalty, discounts)
+    ├── tests/              # Test suites
+    │   ├── unit/           # Unit test files
+    │   └── test_agent.py   # Guardrail and integration tests
+    ├── pyproject.toml      # Python dependencies configuration
+    └── threat_model.md     # STRIDE threat model document
+```
+
+---
+
 ## 🚀 Get Started
 
 ### Prerequisites
